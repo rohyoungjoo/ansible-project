@@ -1,0 +1,18 @@
+- hosts: all
+  become: yes
+  roles:
+    - role: rollback-svc
+      vars:
+        fw_svcs:
+          - http
+          - https
+        svcs:
+          - httpd
+          - firewalld
+        files:
+          - /etc/httpd/conf.d/vhost.conf
+          - /var/www/vhosts
+        pkgs:
+          - httpd
+          - mod_ssl
+          - firewalld

@@ -1,0 +1,30 @@
+Sep  3 16:24:07 ansible2 polkitd[900]: Loading rules from directory /etc/polkit-1/rules.d
+Sep  3 16:24:07 ansible2 polkitd[900]: Loading rules from directory /usr/share/polkit-1/rules.d
+Sep  3 16:24:07 ansible2 polkitd[900]: Finished loading, compiling and executing 13 rules
+Sep  3 16:24:07 ansible2 polkitd[900]: Acquired the name org.freedesktop.PolicyKit1 on the system bus
+Sep  3 16:24:08 ansible2 sshd[988]: Server listening on 0.0.0.0 port 22.
+Sep  3 16:24:08 ansible2 sshd[988]: Server listening on :: port 22.
+Sep  3 20:00:34 ansible2 sshd[1815]: Accepted publickey for ansible from 192.168.10.10 port 33268 ssh2: RSA SHA256:WIAGbe2GqqN8LrnREk7iE7Ffpn5rRZWmNMk7UoXkZ8E
+Sep  3 20:00:34 ansible2 systemd[1819]: pam_unix(systemd-user:session): session opened for user ansible(uid=1001) by ansible(uid=0)
+Sep  3 20:00:34 ansible2 sshd[1815]: pam_unix(sshd:session): session opened for user ansible(uid=1001) by ansible(uid=0)
+Sep  3 20:00:34 ansible2 sudo[2010]: ansible : TTY=pts/0 ; PWD=/home/ansible ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-yvbaevbwywranpvzfnooyrimcinbdvlo ; /usr/bin/python3 /home/ansible/.ansible/tmp/ansible-tmp-1756897234.2239594-5331-91999411436580/AnsiballZ_setup.py'
+Sep  3 20:00:34 ansible2 sudo[2010]: pam_unix(sudo:session): session opened for user root(uid=0) by ansible(uid=1001)
+Sep  3 20:00:35 ansible2 sudo[2010]: pam_unix(sudo:session): session closed for user root
+Sep  3 20:00:39 ansible2 sudo[2205]: ansible : TTY=pts/0 ; PWD=/home/ansible ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-mbyznbpweeknmeewekxaezwhxyljzgbs ; /usr/bin/python3 /home/ansible/.ansible/tmp/ansible-tmp-1756897239.5359893-5389-238709500333170/AnsiballZ_slurp.py'
+Sep  3 20:00:39 ansible2 sudo[2205]: pam_unix(sudo:session): session opened for user root(uid=0) by ansible(uid=1001)
+Sep  3 20:00:39 ansible2 sudo[2205]: pam_unix(sudo:session): session closed for user root
+Sep  3 20:00:43 ansible2 sudo[2406]: ansible : TTY=pts/0 ; PWD=/home/ansible ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-chunzsfjvbzpyszsbrsubbhccsqfukci ; /usr/bin/python3 /home/ansible/.ansible/tmp/ansible-tmp-1756897243.116333-5439-141541658766177/AnsiballZ_setup.py'
+Sep  3 20:00:43 ansible2 sudo[2406]: pam_unix(sudo:session): session opened for user root(uid=0) by ansible(uid=1001)
+Sep  3 20:00:44 ansible2 sudo[2406]: pam_unix(sudo:session): session closed for user root
+Sep  3 20:00:44 ansible2 sudo[2599]: ansible : TTY=pts/0 ; PWD=/home/ansible ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-ylyqeocxmdviilcebcvlpmijpsjylssq ; /usr/bin/python3 /home/ansible/.ansible/tmp/ansible-tmp-1756897244.3063078-5483-213512418352129/AnsiballZ_slurp.py'
+Sep  3 20:00:44 ansible2 sudo[2599]: pam_unix(sudo:session): session opened for user root(uid=0) by ansible(uid=1001)
+Sep  3 20:00:44 ansible2 sudo[2599]: pam_unix(sudo:session): session closed for user root
+Sep  3 20:01:44 ansible2 sshd[1835]: Received disconnect from 192.168.10.10 port 33268:11: disconnected by user
+Sep  3 20:01:44 ansible2 sshd[1835]: Disconnected from user ansible 192.168.10.10 port 33268
+Sep  3 20:01:44 ansible2 sshd[1815]: pam_unix(sshd:session): session closed for user ansible
+Sep  3 20:02:55 ansible2 sshd[2643]: Accepted publickey for ansible from 192.168.10.10 port 42930 ssh2: RSA SHA256:WIAGbe2GqqN8LrnREk7iE7Ffpn5rRZWmNMk7UoXkZ8E
+Sep  3 20:02:55 ansible2 systemd[2647]: pam_unix(systemd-user:session): session opened for user ansible(uid=1001) by ansible(uid=0)
+Sep  3 20:02:55 ansible2 sshd[2643]: pam_unix(sshd:session): session opened for user ansible(uid=1001) by ansible(uid=0)
+Sep  3 20:02:55 ansible2 sudo[2838]: ansible : TTY=pts/0 ; PWD=/home/ansible ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-htildxnawcpdtkoaflqgeharfndrukoz ; /usr/bin/python3 /home/ansible/.ansible/tmp/ansible-tmp-1756897375.516299-5574-252311741545964/AnsiballZ_setup.py'
+Sep  3 20:02:55 ansible2 sudo[2838]: pam_unix(sudo:session): session opened for user root(uid=0) by ansible(uid=1001)
+Sep  3 20:02:56 ansible2 sudo[2838]: pam_unix(sudo:session): session closed for user root

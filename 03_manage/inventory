@@ -1,0 +1,12 @@
+[myself]
+localhost
+
+[intranetweb]
+web1.example.com
+
+[internetweb]
+web2.examplecom
+
+[web:children]
+intranetweb
+internetweb

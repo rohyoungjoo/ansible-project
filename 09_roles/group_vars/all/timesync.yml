@@ -1,0 +1,4 @@
+---
+timesync_ntp_servers:
+  - hostanme: kr.pool.ntp.org
+  - ibrust: true
